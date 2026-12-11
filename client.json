@@ -1,0 +1,15 @@
+{
+  "client_id": "https://mariyanashishmanova.github.io/arpi-mcp/client.json",
+  "client_name": "Arpi",
+  "redirect_uris": [
+    "http://localhost:*/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "mcp:tools"
+}

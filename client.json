@@ -1,5 +1,5 @@
 {
-  "client_id": "https://mariyanashishmanova.github.io/arpi-mcp/client.json",
+  "client_id": "https://mariyanashishmanova.github.io/Arpi_mcp_test/client.json",
   "client_name": "Arpi",
   "redirect_uris": [
     "http://localhost:*/callback"

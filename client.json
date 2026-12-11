@@ -2,7 +2,7 @@
   "client_id": "https://mariyanashishmanova.github.io/Arpi_mcp_test/client.json",
   "client_name": "Arpi",
   "redirect_uris": [
-    "http://localhost:*/callback"
+    "http://localhost:64405/callback"
   ],
   "token_endpoint_auth_method": "none",
   "grant_types": [
